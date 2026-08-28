@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brawl Stars - Fan Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">⭐ BRAWL STARS</div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#brawlers">Brawlers</a>
+            <a href="#modos">Modos</a>
+            <a href="#sobre">Sobre</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <span class="tag">⚡ ENTRE NA BATALHA!</span>
+
+                <h1>BRAWL<br><span>STARS</span></h1>
+
+                <p>
+                    Escolha seu Brawler, monte sua estratégia
+                    e entre em batalhas eletrizantes!
+                </p>
+
+                <button id="playButton">JOGAR AGORA 🎮</button>
+            </div>
+
+            <div class="star">★</div>
+        </section>
+
+        <section id="brawlers" class="section">
+            <h2>🔥 BRAWLERS</h2>
+            <p class="subtitle">Conheça alguns dos personagens mais famosos.</p>
+
+            <div class="cards">
+
+                <div class="card">
+                    <div class="character shelly">🔫</div>
+                    <h3>SHELLY</h3>
+                    <p>Especialista em combate de curta distância.</p>
+                    <button class="infoButton" data-brawler="Shelly">
+                        SABER MAIS
+                    </button>
+                </div>
+
+                <div class="card">
+                    <div class="character colt">🔴</div>
+                    <h3>COLT</h3>
+                    <p>Um atirador rápido com grande poder de fogo.</p>
+                    <button class="infoButton" data-brawler="Colt">
+                        SABER MAIS
+                    </button>
+                </div>
+
+                <div class="card">
+                    <div class="character spike">🌵</div>
+                    <h3>SPIKE</h3>
+                    <p>Um Brawler misterioso que usa espinhos.</p>
+                    <button class="infoButton" data-brawler="Spike">
+                        SABER MAIS
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="modos" class="section modes">
+            <h2>🎯 MODOS DE JOGO</h2>
+
+            <div class="mode-grid">
+                <div class="mode">
+                    <span>💎</span>
+                    <h3>PEGA-GEMA</h3>
+                    <p>Colete 10 gemas e tente manter a vantagem.</p>
+                </div>
+
+                <div class="mode">
+                    <span>⚽</span>
+                    <h3>FUTE-BRAWL</h3>
+                    <p>Marque dois gols antes da equipe adversária.</p>
+                </div>
+
+                <div class="mode">
+                    <span>💀</span>
+                    <h3>COMBATE</h3>
+                    <p>Sobreviva e seja o último Brawler de pé.</p>
+                </div>
+
+                <div class="mode">
+                    <span>🏆</span>
+                    <h3>EVENTOS</h3>
+                    <p>Participe de desafios e tente conseguir recompensas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="about">
+            <h2>⭐ SOBRE BRAWL STARS</h2>
+            <p>
+                Brawl Stars é um jogo de ação com batalhas rápidas,
+                diferentes modos de jogo e vários Brawlers com
+                habilidades únicas.
+            </p>
+
+            <button id="randomButton">ESCOLHER BRAWLER ALEATÓRIO 🎲</button>
+
+            <div id="result"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>⭐ Fan Site de Brawl Stars</p>
+        <p>Este site é um projeto feito para estudo e diversão.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
